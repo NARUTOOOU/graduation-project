@@ -4,6 +4,10 @@
 
 This repository preserves the original DEPI graduation-project materials and adds a documentation layer for the saved GNS3 topology. It is an educational archive, not a production network or a deployable configuration bundle.
 
+[Architecture](docs/ARCHITECTURE.md) · [VLAN and subnet notes](docs/VLANS-AND-SUBNETS.md) · [Topology diagram](docs/assets/topology.svg)
+
+> **Status:** educational archive. The GNS3 topology is preserved; device configurations are not included.
+
 ![GNS3 topology generated from the saved project](docs/assets/topology.svg)
 
 ## Source labels
@@ -34,9 +38,9 @@ Technical statements in this repository use three labels:
 | `DEPI presentation[1].pptx` | Original 22-slide project presentation. Preserved unchanged. |
 | `Depi_Project_backup6.gns3` | Original GNS3 project backup. Preserved unchanged. |
 | `Network Documentation Project DEPI[1].docx` | Original design and configuration write-up. Preserved unchanged. |
-| `docs/ARCHITECTURE.md` | What the topology contains and what it does not prove. |
-| `docs/VLANS-AND-SUBNETS.md` | VLAN, subnet, SVI, and HSRP notes with source labels. |
-| `docs/assets/topology.svg` | Diagram generated from the node coordinates and links in the GNS3 backup. |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | What the topology contains and what it does not prove. |
+| [`docs/VLANS-AND-SUBNETS.md`](docs/VLANS-AND-SUBNETS.md) | VLAN, subnet, SVI, and HSRP notes with source labels. |
+| [`docs/assets/topology.svg`](docs/assets/topology.svg) | Diagram generated from the node coordinates and links in the GNS3 backup. |
 
 ## Topology summary
 
